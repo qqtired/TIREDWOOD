@@ -28,7 +28,7 @@ fs.writeFileSync(HERE + `prompts/${base}.txt`, prompt);
 
 const work = fs.mkdtempSync(path.join(os.tmpdir(), 'dg-icons-'));
 const log = path.join(work, 'last.txt');
-const cmd = ['exec', '-s', 'workspace-write', '-C', work, '--skip-git-repo-check'];
+const cmd = ['exec', '-m', 'gpt-6.3-astra', '-c', 'model_reasoning_effort="xhigh"', '-s', 'workspace-write', '-C', work, '--skip-git-repo-check'];
 if (ref) cmd.push('-i', path.resolve(ref));
 cmd.push('-o', log, '-');
 const t0 = Date.now();
