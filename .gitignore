@@ -13,3 +13,7 @@ docs/release-prep/**/*.png
 
 # Локальные данные сервера (профили, токены)
 data/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
